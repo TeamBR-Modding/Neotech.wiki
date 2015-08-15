@@ -1,5 +1,8 @@
 #Changelog
 
+##2.0.1
+* This was a VERY broken release so its been removed from Curse
+
 ##2.0.0
 * This is a complete re-write of NeoTech
 * Major improvements to FPS
