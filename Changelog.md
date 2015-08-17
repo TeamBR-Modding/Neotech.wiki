@@ -1,6 +1,6 @@
 #Changelog
 
-##2.0.2
+##2.0.3
 * Bunch of bug fixes (Lets just forget 2.0.1 even existed)
 * Added 3 tiers plus a creative RF Storage Cube
 * Added Pipes! They are not craftable yet, but please play with them in creative and let us know!
@@ -8,6 +8,11 @@
 * Separate extract and insert pipe for each type
 * Currently only Item versions are available
 * Eventually pipes will be upgradable
+
+##2.0.2
+* Bunch of bug fixes (Lets just forget 2.0.1 even existed)
+* Added 3 tiers plus a creative RF Storage Cube
+
 
 ##2.0.1
 * This was a VERY broken release so its been removed from Curse
