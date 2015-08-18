@@ -1,5 +1,13 @@
 #Changelog
 
+##2.0.4
+* Bug fixes as always
+* NEI Support for furnace and crusher
+* Tanks. 3 sizes plus creative
+* Energy and Liquid Insertion and Extraction pipes
+* Acceleration pipe. (You wont see much difference with just 1)
+* Next release we should see recipes for the pipes added. 
+
 ##2.0.3
 * Bunch of bug fixes (Lets just forget 2.0.1 even existed)
 * Added 3 tiers plus a creative RF Storage Cube
