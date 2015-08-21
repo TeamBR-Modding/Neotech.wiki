@@ -5,7 +5,7 @@
 * Fixed crash when using pistons
 * Added dual crafting workbench
 * Applying redstone to Tank will stop it draining down
-* Improvements to Pipes
+* Improvements to Pipes. Optimized to run at half the resource cost
 * Added Color variants of Basic Structure Pipe. Each color will only connect to its own color, white, or extraction/insertion pipes. Allows placing pipes beside each other without them connecting
 * NEI Work. Added Overlay for Crusher/Furnace recipes
 * Tweak to initial Crusher Recipe List Creation. I RECOMMEND DELETING EXISTING crusherRecipe.json FILE!!!
