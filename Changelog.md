@@ -1,5 +1,19 @@
 #Changelog
 
+## 2.0.5
+* The bug fixes never end.....
+* Fixed crash when using pistons
+* Added dual crafting workbench
+* Applying redstone to Tank will stop it draining down
+* Improvements to Pipes
+* Added Color variants of Basic Structure Pipe. Each color will only connect to its own color, white, or extraction/insertion pipes. Allows placing pipes beside each other without them connecting
+* NEI Work. Added Overlay for Crusher/Furnace recipes
+* Tweak to initial Crusher Recipe List Creation. I RECOMMEND DELETING EXISTING crusherRecipe.json FILE!!!
+* Added particles to active state of machines
+* Added Bronze dust and ingots. 
+* Waila integration
+* Tweaks to model rendering. We have switched to using the Forge V1 of BlockStates
+
 ##2.0.4
 * Bug fixes as always
 * NEI Support for furnace and crusher
