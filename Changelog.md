@@ -1,5 +1,9 @@
 #Changelog
 
+## 2.0.7
+* Fixed crash on HeadLess servers
+* Fixed Dual Crafting table dupe bug
+
 ## 2.0.5
 * The bug fixes never end.....
 * Fixed crash when using pistons
