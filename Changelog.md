@@ -1,5 +1,8 @@
 #Changelog
 
+## 2.0.8
+* Fixed server crash caused by energy pipes. (This is an ugly fix for now until we can clean it up. You can only see the energy cube from one direction right now)
+
 ## 2.0.7
 * Fixed crash on HeadLess servers
 * Fixed Dual Crafting table dupe bug
