@@ -4,6 +4,7 @@
 * Fixed Crusher not using RF
 * Fixed crash with Thermal Binder when removing things mid process
 * Finally fixed Item Pipes being derpy with ISidedInventories
+* Reduced RF required per upgrade in Thermal Binder
 
 
 ##2.2.3
