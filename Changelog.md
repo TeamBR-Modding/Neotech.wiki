@@ -1,5 +1,24 @@
 #Changelog
 
+##2.2.3
+* 1.8.9 Update
+* We are officially moving to JEI support, I imagine it will be the new NEI so hopefully it will stick around even if NEI updates. It is way easier to work with and we love it.
+* We are also using JEI's in game description feature to start documenting blocks and items. This will make in game documentation simple
+* The update to 1.8.9 brought some improvements in the mod
+* The upgrade system has been started, but not in functional stages just yet for machines
+* New block, the grinder is an early game ore doubling mechanic. Place a vanilla pressure plate on top and jump on that to grind ores. Better plate makes things go faster
+* Upgrade system implemented on extraction pipes, hard drives pull larger stacks, cpus make it faster, control adds redstone control, expansion lets you change mode
+* Use the wrench on an expansion pipe to access motherboard and upgrades when installed
+* Redstone can be toggled to disabled, activate on high, and activate on low
+* Modes can be switched between first available, last available, and round robin
+* Pipe recipes made cheaper
+* Fix for ISidedInventories not working right with pipes, should remove bounce back when others are available
+* Pipes now try to remember what is being sent, this means it will only send what will fit into the inventory and not send more than it needs
+* Player only activated pressure plate added
+* Fixed lag issues with machines and RF storage, should run much better
+* Added recipes for components and thermal binder
+* Grinder JEI support and completion
+
 ## 2.0.8
 * Fixed server crash caused by energy pipes. (This is an ugly fix for now until we can clean it up. You can only see the energy cube from one direction right now)
 
