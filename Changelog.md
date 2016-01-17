@@ -5,6 +5,7 @@
 * Fixed crash with Thermal Binder when removing things mid process
 * Finally fixed Item Pipes being derpy with ISidedInventories
 * Reduced RF required per upgrade in Thermal Binder
+* Started adding tooltip information for upgrade usages
 
 
 ##2.2.3
