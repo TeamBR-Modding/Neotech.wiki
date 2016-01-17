@@ -1,5 +1,11 @@
 #Changelog
 
+##2.2.4(Not Released Yet)
+* Fixed Crusher not using RF
+* Fixed crash with Thermal Binder when removing things mid process
+* Finally fixed Item Pipes being derpy with ISidedInventories
+
+
 ##2.2.3
 * 1.8.9 Update
 * We are officially moving to JEI support, I imagine it will be the new NEI so hopefully it will stick around even if NEI updates. It is way easier to work with and we love it.
