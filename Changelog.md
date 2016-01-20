@@ -1,6 +1,6 @@
 #Changelog
 
-##2.2.4(Not Released Yet)
+##2.2.4
 * Fixed Crusher not using RF
 * Fixed crash with Thermal Binder when removing things mid process
 * Finally fixed Item Pipes being derpy with ISidedInventories
@@ -9,6 +9,7 @@
 * Added ChunkLoader
 * Switch WorldGenerator over to Java Class for SimpleRetrogen Compatability.
     To use CPW's SimpleRetroGen mod, add `com.dyonovan.neotech.managers.NeotechWorldGenerator` to the config.
+* Furnace and Crusher now accept upgrades.
 
 ##2.2.3
 * 1.8.9 Update
