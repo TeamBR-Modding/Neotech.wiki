@@ -6,7 +6,9 @@
 * Finally fixed Item Pipes being derpy with ISidedInventories
 * Reduced RF required per upgrade in Thermal Binder
 * Started adding tooltip information for upgrade usages
-
+* Added ChunkLoader
+* Switch WorldGenerator over to Java Class for SimpleRetrogen Compatability.
+    To use CPW's SimpleRetroGen mod, add `com.dyonovan.neotech.managers.NeotechWorldGenerator` to the config.
 
 ##2.2.3
 * 1.8.9 Update
