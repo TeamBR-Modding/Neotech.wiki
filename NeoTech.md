@@ -5,5 +5,10 @@ NeoTech is a mod about bringing the best of technology to the new age of Minecra
 
 Along with this, we also have a unique pipe network. To learn more, visit the pipes section.
 
+
+# Requirements
+NeoTech is built in part by the Bookshelf API, developed by pauljoda and Dyonovan. It enables us to makes GUIs, Tile Entities, networking, and more easier. Be sure to grab it [here](http://minecraft.curseforge.com/projects/bookshelf-api-library) if you plan to use this mod
+
+
 # Can I help?
 NeoTech is open source, if you want to help us make the mod or if you have ideas feel free to participate. All suggestions and pull requests will be treated equal.
