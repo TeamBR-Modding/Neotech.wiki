@@ -1,5 +1,8 @@
 #Changelog
 
+##2.3.1 (Not Yet Released)
+* Changed Miniature sun to require a Nether Star in crafting recipe to balance.
+
 ##2.3.0 The Pipe Update **BREAK AND REPLACE EXTRACT AND INSERT PIPES** (sorry)
 * Added a flushable chest, apply a redstone signal to clear the inventory
 * Added chunk loaders, 0 around means it'll load its own chunk. Can expand to 3 around (5x5 chunk area)
