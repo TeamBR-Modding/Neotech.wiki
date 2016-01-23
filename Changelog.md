@@ -1,5 +1,20 @@
 #Changelog
 
+##2.3 The Pipe Update **BREAK AND REPLACE EXTRACT AND INSERT PIPES** (sorry)
+* Added a flushable chest, apply a redstone signal to clear the inventory
+* Added solid bronze block, changed textures to look better
+* Fixed issue with energy size not updating with upgrades in machines on reload
+* Pipe rendering improved, won't show walls inside pipes
+* Huge performance fix, pipes not cache their pipe map
+* Added pipe filters (control upgrade)
+* Added pipe frequencies (expansion upgrade)
+* Added ability to disable Insert/Extract pipe connections (control upgrade)
+* Improved item rendering in pipes, shows stack and rotates
+* Redstone control for input pipes
+* Advanced pipes now share common super class, makes things cleaner
+* Wrench rotates blocks, shift right click pipes to remove them
+* New wrench texture and renders as tool
+
 ##2.2.4
 * Fixed Crusher not using RF
 * Fixed crash with Thermal Binder when removing things mid process
