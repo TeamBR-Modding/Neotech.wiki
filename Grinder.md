@@ -1,7 +1,8 @@
 # Grinder
 
-![Grinder](http://teambrmodding.com/neotechpics/grinder.png)
-
+<p align="center">
+  <img src="http://teambrmodding.com/neotechpics/grinder.png" alt="Grinder"/>
+</p>
 The Grinder is an early game ore doubling machine.
 
 By placing a pressure plate on top of the grinder, then jumping up and down, will grind ores and other things. The higher you fall onto the pressure plate, the more grinding it will do per operation.
