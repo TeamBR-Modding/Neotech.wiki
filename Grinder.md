@@ -18,9 +18,9 @@ By placing a pressure plate on top of the grinder, then jumping up and down, wil
 ### Player Sensitive Pressure Plate
 * 1.50 Increase In Operations
 
-### Golden Pressure Plate
+### Iron Pressure Plate
 * 1.75 Increase In Operations
 
-### Iron Pressure Plate
+### Golden Pressure Plate
 * 2.0 Increase In Operations
 
