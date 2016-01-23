@@ -2,6 +2,7 @@
 
 ##2.3 The Pipe Update **BREAK AND REPLACE EXTRACT AND INSERT PIPES** (sorry)
 * Added a flushable chest, apply a redstone signal to clear the inventory
+* Added chunk loaders, 0 around means it'll load its own chunk. Can expand to 3 around (5x5 chunk area)
 * Added solid bronze block, changed textures to look better
 * Fixed issue with energy size not updating with upgrades in machines on reload
 * Pipe rendering improved, won't show walls inside pipes
