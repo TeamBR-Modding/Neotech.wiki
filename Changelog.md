@@ -1,6 +1,19 @@
 #Changelog
 
-##2.3.1 (Not Yet Released)
+##2.3.1 BETA  **CONFIG DIRECTORY MUST BE DELETED TO ENABLE NEW GENERATION OF CONFIGS**
+* Changed all inventories to IItemHandler, no more IInventory or ISided. If a mod isn't interacting well with our inventories, tell that mod author to handle IItemHandlers as Forge has stated this is the new practice
+* Finished implementing upgrades on all machines/generators
+* Crusher can be upgraded to have secondary output, use expansion upgrade
+* Added Dimensional Storage, a barrel like storage system
+* Improved tank model/handling
+* Implemented Forge Update checker
+* Added colored stars
+* Added redstone clock
+* Added trash bag, will automatically trash items set in its filter (right click with trash bag) on item pickup
+* Machines have been refactored into Producers and Generators. They should be much more efficient
+* GUIs have been improved to look better. Motherboards are on tabs and all upgrade functionality is available in one GUI
+* Pipes have been condensed to just Interface pipes, they act as extraction and insert pipes
+* Pipes have been made more efficient
 * Changed Miniature sun to require a Nether Star in crafting recipe to balance.
 * Fixed Crusher/Grinder not working with colored wool. You will need to _**delete config/Neotech/Registries/CrusherRegistry.json**_
 
