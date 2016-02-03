@@ -1,5 +1,3 @@
-#Thermal Binder
-
 This machine is used to combine your selected upgrades onto a Empty Motherboard and produces a Filled Motherboard
 
 It requires power to operate.
