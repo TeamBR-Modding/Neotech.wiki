@@ -1,1 +1,1 @@
-## A Motherboard is a custom upgrade pack for NeoTech machines.To make one you'll need a Thermal Binder and some upgrades.
+## A Motherboard is a custom upgrade pack for NeoTech machines.To make one you'll need a Thermal Binder , a empty motherboard and some upgrades.Just put the Motherboard into the Thermal Binder with the upgrades(shift+click must work) and push the start button.
