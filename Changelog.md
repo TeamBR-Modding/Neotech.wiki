@@ -1,5 +1,15 @@
 #Changelog
 
+##2.3.2
+* New Item. Spawner Relocator. Moves spawners. Hold right click till full extension, then release.
+* Storage Crate now Lockable
+* Code has been optimized and should improve performance.
+* Add Information Tab (Left Side) to all machine explaining what they do and what upgrades they accept.
+* Fixed Issue with Item/Liquid Pipes and Tanks (Fixes #64)
+* Fixed Furnace Generator not using fuel (Fixes #62)
+
+** If upgrading from version 2.3.0 or earlier, you MUST DELETE THE NEOTECH CONFIG DIRECTORY **
+
 ##2.3.1 BETA  **CONFIG DIRECTORY MUST BE DELETED TO ENABLE NEW GENERATION OF CONFIGS**
 * Changed all inventories to IItemHandler, no more IInventory or ISided. If a mod isn't interacting well with our inventories, tell that mod author to handle IItemHandlers as Forge has stated this is the new practice
 * Finished implementing upgrades on all machines/generators
