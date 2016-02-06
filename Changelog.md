@@ -1,5 +1,12 @@
 #Changelog
 
+##2.3.3
+* New Blocks. 3 tiers of solar panels. 10/80/640 RF/t
+* Fixed Update Available Spam
+* Power Pipes trying to insert into Generators
+* Fixed Storage Crate going above 64 stacks
+* General Bug Fixes
+
 ##2.3.2
 * New Item. Spawner Relocator. Moves spawners. Hold right click till full extension, then release.
 * Storage Crate now Lockable
