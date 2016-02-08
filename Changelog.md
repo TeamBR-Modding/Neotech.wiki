@@ -1,5 +1,15 @@
 #Changelog
 
+##2.3.4
+* Added an Electric Pump
+* Storage Crate now will fill with everything in your inventory by double right clicking
+* Added Config option for max chunkloader size (#79)
+* Fixed Redstone mode Reset of World Load (#86)
+* Fixed Item/Fluid interface crash (#83/#85)
+* Fixed trying to render on missing TE's (#82)
+* Fixed Item Pipes sending more items then receiving inventory can handle and just dropping them on Floor (#81)
+* Fixed Crusher going past MaxStackSize (#77/#78)
+
 ##2.3.3
 * New Blocks. 3 tiers of solar panels. 10/80/640 RF/t
 * Fixed Update Available Spam
