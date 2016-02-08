@@ -9,6 +9,7 @@
 * Fixed trying to render on missing TE's (#82)
 * Fixed Item Pipes sending more items then receiving inventory can handle and just dropping them on Floor (#81)
 * Fixed Crusher going past MaxStackSize (#77/#78)
+* Fixed multiple update notifications
 
 ##2.3.3
 * New Blocks. 3 tiers of solar panels. 10/80/640 RF/t
