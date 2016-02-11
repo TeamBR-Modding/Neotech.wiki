@@ -1,5 +1,15 @@
 #Changelog
 
+##2.3.5
+* Updated to use the Official COFHApi. MAY NOT WORK WITH OTHER MODS THAT HAVEN'T SWITCHED TO OFFICIAL API
+* Lots of updates to pipes. This should hopefully solve any issue that were happening with pipes.
+* Make pipe recipes cheaper
+* Increase RF/t output of energy pipes and RFStorage
+* Added a Pump
+* Storage Crate can now be filled by double right clicking
+* Fixed Solar Panels being able to output energy to any side. Should only be able to output to bottom
+* Normal collection of Bug Fixes :)
+
 ##2.3.4
 * Added an Electric Pump
 * Storage Crate now will fill with everything in your inventory by double right clicking
