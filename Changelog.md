@@ -5,8 +5,6 @@
 * Lots of updates to pipes. This should hopefully solve any issue that were happening with pipes.
 * Make pipe recipes cheaper
 * Increase RF/t output of energy pipes and RFStorage
-* Added a Pump
-* Storage Crate can now be filled by double right clicking
 * Fixed Solar Panels being able to output energy to any side. Should only be able to output to bottom
 * Normal collection of Bug Fixes :)
 
