@@ -5,6 +5,7 @@
 * Added Tree Farm
 * Added Mob Gun and Mob Net. Allows capturing of mobs and animals
 * Added Mob Stand. Display all your captured animals
+* Interface pipes now default to Insert. To configure Shift/Right click with a wrench
 * Solar Panels now hold different amounts of energy depending on Tier
 * Added Waila information for the Pump
 * Fixed Storage Crate sometimes loosing its display
