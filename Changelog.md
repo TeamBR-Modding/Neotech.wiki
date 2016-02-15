@@ -1,5 +1,16 @@
 #Changelog
 
+##2.3.6 - Beta
+* Added Void Tank
+* Added Tree Farm
+* Added Mob Gun and Mob Net. Allows capturing of mobs and animals
+* Added Mob Stand. Display all your captured animals
+* Solar Panels now hold different amounts of energy depending on Tier
+* Added Waila information for the Pump
+* Fixed Storage Crate sometimes loosing its display
+* More Fixes/Improvements to Pipes
+* General Fixes/Improvements
+
 ##2.3.5
 * Updated to use the Official COFHApi. MAY NOT WORK WITH OTHER MODS THAT HAVEN'T SWITCHED TO OFFICIAL API
 * Lots of updates to pipes. This should hopefully solve any issue that were happening with pipes.
