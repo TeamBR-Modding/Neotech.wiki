@@ -1,5 +1,21 @@
 #Changelog
 
+##2.3.7
+* Added Crucible. Melts metals in to there Liquid/Molten Form.
+* Added Solidifer. Creates Nuggets/Ingots/Blocks from liquid/molten metals
+* Lots new Metals. We recommend using Simply Retrogen to generate new ores in existing worlds.
+* Dynamic Model System for rendering Fluids
+* RF Storage blocks now have a Charge Slots for Items
+* Created 3 Tiers of Item Batteries. Currently only used in crafting recipes. Chargeable in RF Storage
+* Dimensional Crate will now take a Motherboard (just right click crate with motherboard in hand). Left Click with wrench to remove. Currently only supports Hard Drives to increase Storage size.
+* Localized/Standardized Locale formats.
+* Fluid Pipes will now only insert fluids 100mb minimum.
+* Tanks now interface with IFluidContainer Items and Buckets. If you right click with a tank/bucket in your inventory, it will fill them from the tank in the world.
+![Image](http://i.imgur.com/6RT6VjF.gifv)
+* Mob Gun now requires steel and a battery to make. Uses RF to shoot nets
+* Distance that net flies now dependent on how long you Hold Down the Mob Gun
+
+
 ##2.3.6 - Beta
 * Added Void Tank
 * Added Tree Farm
