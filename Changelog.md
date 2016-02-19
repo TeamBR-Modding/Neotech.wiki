@@ -12,6 +12,7 @@
 * Fluid Pipes will now only insert fluids 100mb minimum.
 * Mob Gun now requires steel and a battery to make. Uses RF to shoot nets
 * Distance that net flies now dependent on how long you Hold Down the Mob Gun
+* Added option to Mob Stand to display Custom Named Mobs. Either nametag a mob before capturing or use the Mob Net in an anvil to give it a name. Keeps name on release.
 * Tanks now interface with IFluidContainer Items and Buckets. If you right click with a tank/bucket in your inventory, it will fill them from the tank in the world.
 
 ![Image](http://teambrmodding.com/neotechpics/tank.gif)
