@@ -3,7 +3,7 @@
 ##2.3.7
 * Added Crucible. Melts metals in to there Liquid/Molten Form.
 * Added Solidifer. Creates Nuggets/Ingots/Blocks from liquid/molten metals
-* Lots new Metals. We recommend using Simply Retrogen to generate new ores in existing worlds.
+* Lots new Metals. We recommend using Simply Retrogen to generate new ores in existing worlds. (Add com.dyonovan.neotech.world.NeotechWorldGenerator to config)
 * Dynamic Model System for rendering Fluids
 * RF Storage blocks now have a Charge Slots for Items
 * Created 3 Tiers of Item Batteries. Currently only used in crafting recipes. Chargeable in RF Storage
@@ -15,6 +15,8 @@
 * Tanks now interface with IFluidContainer Items and Buckets. If you right click with a tank/bucket in your inventory, it will fill them from the tank in the world.
 
 ![Image](http://teambrmodding.com/neotechpics/tank.gif)
+
+* Tons of bug fixes
 
 ##2.3.6 - Beta
 * Added Void Tank
