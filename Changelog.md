@@ -1,5 +1,11 @@
 #Changelog
 
+##2.3.8 (Not Release Yet)
+* Added an ElectroMagnet. Will pull things towards you... Many things.. Muwahahahahaha
+* Added Expansion Upgrade to Dimensional Crate. This will turn it into a cobble gen when there is a block of lava and a block of water beside it.
+
+![CobbleGen](http://teambrmodding.com/neotechpics/cobblegen.gif)
+
 ##2.3.7
 * Added Crucible. Melts metals in to there Liquid/Molten Form.
 * Added Solidifer. Creates Nuggets/Ingots/Blocks from liquid/molten metals
