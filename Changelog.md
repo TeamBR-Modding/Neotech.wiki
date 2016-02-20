@@ -18,6 +18,7 @@
 ![Image](http://teambrmodding.com/neotechpics/tank.gif)
 
 * Tons of bug fixes
+* **YOU MUST DELETE YOUR config/NeoTech/Registries/crusherRecipe.json file so it can be rebuilt with the new ores**
 
 ##2.3.6 - Beta
 * Added Void Tank
