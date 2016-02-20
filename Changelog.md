@@ -5,7 +5,7 @@
 * Added Solidifer. Creates Nuggets/Ingots/Blocks from liquid/molten metals
 * Lots new Metals. We recommend using Simply Retrogen to generate new ores in existing worlds. (Add com.dyonovan.neotech.world.NeotechWorldGenerator to config)
 * Dynamic Model System for rendering Fluids
-* RF Storage blocks now have a Charge Slots for Items
+* RF Storage blocks now have a Charge Slots for Items **YOU NEED TO BREAK AND REPLACE ANY EXISTING IN WORLD BEFORE YOU USE THE CHARGE SLOTS OR YOU WILL CRASH**
 * Created 3 Tiers of Item Batteries. Currently only used in crafting recipes. Chargeable in RF Storage
 * Dimensional Crate will now take a Motherboard (just right click crate with motherboard in hand). Left Click with wrench to remove. Currently only supports Hard Drives to increase Storage size.
 * Localized/Standardized Locale formats.
