@@ -6,6 +6,8 @@
 
 ![CobbleGen](http://teambrmodding.com/neotechpics/cobblegen.gif)
 
+* Added Control Upgrade to Dimensional Crate. This will allow oreDict interaction.
+
 ##2.3.7
 * Added Crucible. Melts metals in to there Liquid/Molten Form.
 * Added Solidifer. Creates Nuggets/Ingots/Blocks from liquid/molten metals
