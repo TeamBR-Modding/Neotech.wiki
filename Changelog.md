@@ -7,6 +7,8 @@
 ![CobbleGen](http://teambrmodding.com/neotechpics/cobblegen.gif)
 
 * Added Control Upgrade to Dimensional Crate. This will allow oreDict interaction.
+* Fixed RF Storage not keeping RF when broken.
+* Fixed Electric Solidifier having 2 recipes and Electric Crucible not having any
 
 ##2.3.7
 * Added Crucible. Melts metals in to there Liquid/Molten Form.
