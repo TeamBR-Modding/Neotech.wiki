@@ -5,6 +5,11 @@
 * New machines, Alloyer, and centrifuge. (Deals with molten iron and such)
 * Added an ElectroMagnet. Will pull things towards you... Many things.. Muwahahahahaha
 * Added Expansion Upgrade to Dimensional Crate. This will turn it into a cobble gen when there is a block of lava and a block of water beside it.
+* Thermal Binder now requires molten tin to operate
+* Thermal Binder also is used to apply upgrades to tools
+* You can no longer take upgrades off a motherboard once bound
+* Tool system, right now just pick and sword. Recipes/names/icons WIP but function is there
+* Added tons of tool upgrades, look them up and see them all
 
 ![CobbleGen](http://teambrmodding.com/neotechpics/cobblegen.gif)
 
