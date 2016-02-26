@@ -1,6 +1,6 @@
 #Changelog
 
-##2.3.8 (Not Release Yet)
+##2.3.8 
 * New Recipe system, supports auto updating and in game commands
 * New machines, Alloyer, and centrifuge. (Deals with molten iron and such)
 * Added an ElectroMagnet. Will pull things towards you... Many things.. Muwahahahahaha
