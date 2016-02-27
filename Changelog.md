@@ -1,5 +1,9 @@
 #Changelog
 
+##3.7.8b
+* Fixed issues with JEI and Fluids
+* Fixed issues with Fluids and Machines
+
 ##2.3.8a
 * Fixed an issue with NeoTech and Tinkers Construct registering the same fluid.
 
