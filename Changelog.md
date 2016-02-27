@@ -1,5 +1,8 @@
 #Changelog
 
+##2.3.8a
+* Fixed an issue with NeoTech and Tinkers Construct registering the same fluid.
+
 ##2.3.8 
 * New Recipe system, supports auto updating and in game commands
 * New machines, Alloyer, and centrifuge. (Deals with molten iron and such)
