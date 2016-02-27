@@ -1,8 +1,11 @@
 #Changelog
 
-##3.7.8b
+##3.7.9
 * Fixed issues with JEI and Fluids
 * Fixed issues with Fluids and Machines
+* Added Connected Texture Blocks
+* Added Phantom Glass (Able to walk through)
+* Added Void Glass (Blocks Light)
 
 ##2.3.8a
 * Fixed an issue with NeoTech and Tinkers Construct registering the same fluid.
