@@ -7,6 +7,7 @@
 * MCMultipart is now required (http://minecraft.curseforge.com/projects/mcmultipart)
 * Fix issue with Creative Tanks
 * Changed Recipes and Amounts for RF Storage and Solar Panels. 
+* Bumped Versions of ALL Machine Registry files. If you had added any custom recipes, they will need to be re-added.
 * Normal bug fixes.
 
 
