@@ -1,5 +1,15 @@
 #Changelog
 
+##3.8.0 - The Great Conduit Conversion
+* Pipes now operate more towards a conduit network. This should solve all the issues we have been having with pipes including lag issues, mod interaction, etc.
+* Pipes now accept Multipart Covers. You can now hide your pipes!
+* Added Climbing wall. Hold Shift and click blocks above you. Faster than ladders!
+* MCMultipart is now required (http://minecraft.curseforge.com/projects/mcmultipart)
+* Fix issue with Creative Tanks
+* Changed Recipes and Amounts for RF Storage and Solar Panels. 
+* Normal bug fixes.
+
+
 ##3.7.9
 * Fixed issues with JEI and Fluids
 * Fixed issues with Fluids and Machines
