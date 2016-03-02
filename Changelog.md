@@ -5,6 +5,7 @@
 * Pipes now accept Multipart Covers. You can now hide your pipes!
 * Added Climbing wall. Hold Shift and click blocks above you. Faster than ladders!
 * MCMultipart is now required (http://minecraft.curseforge.com/projects/mcmultipart)
+* Fixed issue with fluids not being registered if Tinkers isn't present.
 * Fix issue with Creative Tanks
 * Changed Recipes and Amounts for RF Storage and Solar Panels. 
 * Bumped Versions of ALL Machine Registry files. If you had added any custom recipes, they will need to be re-added.
