@@ -1,6 +1,9 @@
 #Changelog
 
 ##2.4.1 - Bug Fixes
+* Added Electric Armor
+* Added Feather Falling, Jetpack, and Gliding upgrade modules for Electric Armor
+* Added Fortune upgrade for Electric Sword
 * Fixed pipes not pulling out all liquids in some machines
 * Fixed fluid pipes no filtering with the new forge buckets
 * Fixed issues with the pump
