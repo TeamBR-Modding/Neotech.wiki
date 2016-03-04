@@ -5,6 +5,10 @@
 * Fixed fluid pipes no filtering with the new forge buckets
 * Fixed issues with the pump
 * RF pipes now transmit on tick instead of second, others still operate the same
+* Fixed RF Storage and anything containing an RF Battery
+* Fixed Crafting Net Launchers
+* Fixed Advanced and Elite tanks not getting the proper storage amount when placed for first time.
+
 
 ##2.4.0 - The Great Conduit Conversion
 * Pipes now operate more towards a conduit network. This should solve all the issues we have been having with pipes including lag issues, mod interaction, etc.
