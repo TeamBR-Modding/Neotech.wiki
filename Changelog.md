@@ -1,9 +1,11 @@
 #Changelog
+#Minecraft 1.9
 
 ##3.0.0 - The World Change
 * Updated to Minecraft 1.9
 * Currently McMultipart and Waila are disabled until they are updated
 
+#Minecraft 1.8.9
 ##2.4.1 - Bug Fixes
 * Added Electric Armor
 * Added Feather Falling, Jetpack, and Gliding upgrade modules for Electric Armor
