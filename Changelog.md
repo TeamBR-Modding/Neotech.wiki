@@ -1,6 +1,10 @@
 #Changelog
 #Minecraft 1.9
 
+##3.0.3
+* Fixed crash when logging in
+* Special thanks to Zolingoto for helping track down the issue
+
 ##3.0.1
 * Updated to Forge 1811
 * Fixed duplication when breaking certain items
