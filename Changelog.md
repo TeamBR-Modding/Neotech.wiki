@@ -1,6 +1,10 @@
 #Changelog
 #Minecraft 1.9
 
+##3.0.1
+* Updated to Forge 1811
+* Fixed duplication when breaking certain items
+
 ##3.0.0 - The World Change
 * Updated to Minecraft 1.9
 * Currently McMultipart and Waila are disabled until they are updated
