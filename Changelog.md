@@ -1,6 +1,9 @@
 #Changelog
 #Minecraft 1.9
 
+##3.0.6
+* Fix RF storage comparator output
+
 ##3.0.4
 * Updated to Forge 1813
 * Fixed crash with Tinkers Construct
