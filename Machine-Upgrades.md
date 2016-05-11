@@ -1,3 +1,5 @@
+![](http://i.imgur.com/tCUQLpg.png)
+
 **Machine Upgrades** are items that are added into machines or pipes through a [Motherboard](Motherboard) in order to add functionality. 
 
 > For upgrades compatible with tools, see [Tool Upgrades](Tool-Upgrades)
@@ -14,7 +16,7 @@ Machines and pipes generally have an interface, where the motherboard is install
 
 The following upgrade items can be placed into a motherboard and then into machines and pipes: 
 
-* **[Hard Drive](Hard-Drive-Upgrade)** (Stackable)
-* **[Controller](Controller-Upgrade)** (One only)
-* **[Processor](Processor-Upgrade)** (Stackable)
-* **(???)** (One only)
+* **[HardDrive Upgrade](HardDrive-Upgrade)** (Max 8)
+* **[Controller Upgrade](Controller-Upgrade)** (One only)
+* **[Processor Upgrade](Processor-Upgrade)** (Max 8)
+* **[Expansion Upgrade](Expansion-Upgrade)** (One only)
