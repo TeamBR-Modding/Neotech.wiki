@@ -12,7 +12,7 @@ The very first machine you will ever build is the [Grinder](Grinder). The *Grind
 
 Once you have some ores dusted and smelted (ah, good old Vanilla Furnace!), go find some Redstone and get ready to make the [Electric Crusher](Electric-Crusher) and [Electric Furnace](Electric-Furnace). Albeit slowly at first, and provided enough [Power](Power-System), they will turn ores to dust and dust to ingots for you.
 
-But hey this is all manual, still! "How do I automate this", you might ask. Fear not, there are [Machine Upgrades](Machine Upgrades) for the task! 
+But hey this is all manual, still! "How do I automate this", you might ask. Fear not, there are [Machine Upgrades](Machine-Upgrades) for the task! 
 
 ## Double ~~Rainbow~~ Crafting
 
@@ -32,7 +32,7 @@ When you're ready to go forward with some better tools and machines, melt down s
 
 Provided you're generating enough power to feed these beast machines and have continued to gather resources, you are probably now ready to rake in the cash in the form of *three* ingots per ore! You heard it right, folks. This is done by melting down ores in the [Electric Crucible](Electric-Crucible) which gives you three ingots worth of *Dirty Molten something*. 
 
-Move this dirty stuff to your new [Electric Centrifuge](Electric-Centrifuge) to clean it up (you get some lava to recycle into your [fluid generators](Fluid-Generator), rejoice!) before solidifying it back into ingots (or blocks, or nuggets) in the last machine of this bunch: the [Electric Solidifier](Electric Solidifier). Now we're talking!
+Move this dirty stuff to your new [Electric Centrifuge](Electric-Centrifuge) to clean it up (you get some lava to recycle into your [fluid generators](Fluid-Generator), rejoice!) before solidifying it back into ingots (or blocks, or nuggets) in the last machine of this bunch: the [Electric Solidifier](Electric-Solidifier). Now we're talking!
 
 ## Logging and Pumping
 
