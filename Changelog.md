@@ -1,4 +1,10 @@
 #Changelog
+#Minecraft 1.9.4
+
+##3.1.0
+* Updated to Forge/MC 1.9.4-12.17.0.1965
+* THIS IS JUST AN UPDATE. I WILL BE WORKING ON BUG FIXES OVER THE NEXT WEEK
+
 #Minecraft 1.9
 
 ##3.0.6
