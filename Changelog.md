@@ -4,6 +4,7 @@
 ##3.1.0
 * Updated to Forge/MC 1.9.4-12.17.0.1965
 * All Credit and special thanks goes to @JCMain for the actual update work!
+* Fixed recipe conflict with Vanilla Redstone Torch. (No Clue how that ever got in there)
 * THIS IS JUST AN UPDATE. I WILL BE WORKING ON BUG FIXES OVER THE NEXT WEEK
 
 #Minecraft 1.9
