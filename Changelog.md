@@ -1,4 +1,13 @@
 #Changelog
+#Minecraft 1.10.2
+##4.0.0
+* Complete Rewrite
+* Fix duped drops
+* Fix tree farm
+* Fix centrifuge not giving dirty fluids
+* Improved capability exposing
+* Fix fluid rendering on tank item
+
 #Minecraft 1.9.4
 
 ##3.1.0
