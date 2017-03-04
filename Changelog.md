@@ -1,4 +1,13 @@
 #Changelog
+#Minecraft 1.11.2
+##5.0.0
+* Update to 1.11.2
+* Added ability for storage block items to charge inventory
+* Tooltips added to all things
+* JEI descriptions added
+* Disabled HDDs as they are not being used
+* Move to only Forge Energy, no longer supporting other systems
+
 #Minecraft 1.10.2
 ##4.0.0
 * Complete Rewrite
